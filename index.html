@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cultura da Coreia do Sul</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Montserrat',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+line-height:1.6;
+
+}
+
+
+/* HEADER */
+
+header{
+
+background:linear-gradient(45deg,#ff006e,#ff7b00);
+
+padding:60px 20px;
+
+text-align:center;
+
+border-bottom-left-radius:40px;
+border-bottom-right-radius:40px;
+
+box-shadow:0 5px 20px rgba(0,0,0,.4);
+
+}
+
+header h1{
+
+font-family:'Permanent Marker';
+
+font-size:3rem;
+
+margin-bottom:10px;
+
+}
+
+header p{
+
+font-size:1.1rem;
+
+}
+
+
+/* BANNER */
+
+.banner-container{
+
+padding:30px;
+text-align:center;
+
+}
+
+.banner{
+
+width:100%;
+max-width:1100px;
+
+border-radius:25px;
+
+border:4px solid white;
+
+box-shadow:0 0 25px rgba(255,255,255,.3);
+
+}
+
+
+/* MENU */
+
+nav{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+padding:20px;
+
+flex-wrap:wrap;
+
+background:#111827;
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+background:white;
+
+padding:12px 20px;
+
+border-radius:50px;
+
+font-weight:bold;
+
+color:#ff006e;
+
+transition:.4s;
+
+}
+
+nav a:hover{
+
+background:#ff006e;
+color:white;
+
+transform:translateY(-4px);
+
+}
+
+
+/* CONTAINER */
+
+.container{
+
+width:90%;
+max-width:1100px;
+
+margin:auto;
+
+padding:40px 0;
+
+}
+
+
+/* CARDS */
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+padding:30px;
+
+margin-bottom:35px;
+
+border-radius:30px;
+
+backdrop-filter:blur(10px);
+
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+
+transition:.5s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h2{
+
+color:#ffb703;
+
+margin-bottom:15px;
+
+font-size:2rem;
+
+}
+
+.card img{
+
+width:100%;
+
+height:350px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+margin:20px 0;
+
+border:3px solid rgba(255,255,255,.2);
+
+}
+
+
+/* BOTÕES ESTILO YOUTUBE */
+
+.like-box{
+
+display:flex;
+gap:15px;
+margin-top:20px;
+
+}
+
+.like-box button{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+border:none;
+
+padding:12px 20px;
+
+border-radius:25px;
+
+font-size:16px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.like-box button:hover{
+
+transform:scale(1.08);
+
+}
+
+.like-box i{
+
+font-size:18px;
+
+}
+
+.like-btn{
+
+background:#272727;
+color:white;
+
+}
+
+.dislike-btn{
+
+background:#272727;
+color:white;
+
+}
+
+.like-btn:hover{
+
+background:#3b82f6;
+
+}
+
+.dislike-btn:hover{
+
+background:#ef4444;
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+background:#111827;
+
+padding:30px;
+
+text-align:center;
+
+margin-top:30px;
+
+color:#ccc;
+
+}
+
+
+/* RESPONSIVO */
+
+@media(max-width:700px){
+
+header h1{
+
+font-size:2rem;
+
+}
+
+.like-box{
+
+flex-direction:column;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🇰🇷 Cultura da Coreia do Sul</h1>
+
+<p>Conheça tradições, sabores e lugares incríveis da Coreia</p>
+
+</header>
+
+
+<div class="banner-container">
+
+<img src="imagens/banner.png" class="banner">
+
+</div>
+
+
+<nav>
+
+<a href="#introducao">Introdução</a>
+
+<a href="#bloco1">Tradições</a>
+
+<a href="#bloco2">Gastronomia</a>
+
+<a href="#bloco3">Turismo</a>
+
+</nav>
+
+
+
+<div class="container">
+
+<section class="card" id="introducao">
+
+<h2>Sobre a Coreia do Sul</h2>
+
+<p>
+
+A Coreia do Sul é conhecida por sua mistura entre tradição e modernidade.
+Sua cultura reúne tecnologia, música, culinária e lugares históricos.
+
+</p>
+
+</section>
+
+
+<section class="card" id="bloco1">
+
+<h2>🏯 Tradições Coreanas</h2>
+
+<img src="imagens/Gemini_Generated_Image_d2dzjyd2dzjyd2dz.png">
+
+<p>
+
+O Hanbok é uma roupa tradicional usada em celebrações especiais.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="votar('1','like')">
+
+<i class="fa-regular fa-thumbs-up"></i>
+
+<span id="like-1">0</span>
+
+</button>
+
+
+<button class="dislike-btn" onclick="votar('1','dislike')">
+
+<i class="fa-regular fa-thumbs-down"></i>
+
+<span id="dislike-1">0</span>
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<section class="card" id="bloco2">
+
+<h2>🍜 Gastronomia Coreana</h2>
+
+<img src="imagens/comidas.png">
+
+<p>
+
+A culinária coreana é famosa por Kimchi, Bibimbap e diversos pratos típicos.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="votar('2','like')">
+
+<i class="fa-regular fa-thumbs-up"></i>
+
+<span id="like-2">0</span>
+
+</button>
+
+
+<button class="dislike-btn" onclick="votar('2','dislike')">
+
+<i class="fa-regular fa-thumbs-down"></i>
+
+<span id="dislike-2">0</span>
+
+</button>
+
+</div>
+
+</section>
+
+
+
+<section class="card" id="bloco3">
+
+<h2>🌆 Lugares Famosos</h2>
+
+<img src="imagens/cidade.png">
+
+<p>
+
+A Coreia do Sul possui lugares incríveis como Seul e palácios históricos.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="votar('3','like')">
+
+<i class="fa-regular fa-thumbs-up"></i>
+
+<span id="like-3">0</span>
+
+</button>
+
+
+<button class="dislike-btn" onclick="votar('3','dislike')">
+
+<i class="fa-regular fa-thumbs-down"></i>
+
+<span id="dislike-3">0</span>
+
+</button>
+
+</div>
+
+</section>
+
+</div>
+
+
+<footer>
+
+© 2026 - Cultura da Coreia do Sul | Feito por Maria Eduarda
+
+</footer>
+
+
+<script>
+
+let votos = {};
+
+function votar(id,tipo){
+
+if(!votos[id]){
+
+votos[id]={
+
+like:0,
+dislike:0,
+escolha:null
+
+};
+
+}
+
+if(votos[id].escolha===tipo){
+
+votos[id][tipo]--;
+votos[id].escolha=null;
+
+}
+
+else{
+
+if(votos[id].escolha){
+
+votos[id][votos[id].escolha]--;
+
+}
+
+votos[id][tipo]++;
+votos[id].escolha=tipo;
+
+}
+
+atualizar(id);
+
+}
+
+function atualizar(id){
+
+document.getElementById("like-"+id).innerHTML=votos[id].like;
+
+document.getElementById("dislike-"+id).innerHTML=votos[id].dislike;
+
+}
+
+</script>
+
+</body>
+</html>
+```
